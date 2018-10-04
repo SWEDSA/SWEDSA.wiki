@@ -14,7 +14,7 @@ utilise stop and search data.
 
 Select appropriate structures and algorithms to solve a problem
 efficiently.
-  
+ 
 Utilise appropriate library resources to limit re-inventing the
 wheel.
   
@@ -22,10 +22,10 @@ wheel.
 ================================================================
 
 ADV Task Overview:
-    
+-----------------------------------------------------------------    
 Using profiling tools to measure and contrast versions of your
 software for efficiency.
-      
+-------      
 Using an appropriate source code versioning (SCM/VCS) solution
 to manage your group’s source code and maintain a revision and
 contribution history tagged appropriately by the contributing
