@@ -1,6 +1,6 @@
 Groupwork assignment for: 5117COMP - Data Structures and Algorithms.
 --
-Group Members ; Ibrahim,Lewy,James,Callum and Robert
+Group Members; Ibrahim,Lewy,James,Callum and Robert
 --------------------
 
 Basic Task Overview:
