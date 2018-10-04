@@ -1,5 +1,3 @@
-Welcome to the SWEDSA wiki!
---
 Groupwork assignment for: 5117COMP - Data Structures and Algorithms.
 --
 Group Members ; Ibrahim,Lewy,James,Callum and Robert
