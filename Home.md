@@ -3,7 +3,7 @@ Groupwork assignment for 5117COMP - Data Structures and Algorithms.
 Group Members ; Ibrahim,Lewy,James,Callum and Robert
 
 
-==================================================================================
+================================================================
 
 Basic Task Overview:
 
@@ -15,7 +15,7 @@ Basic Task Overview:
   Uilise appropriate library resources to limit re-inventing the wheel.
   
   
-==================================================================================
+================================================================
 
     ADV Task Overview:
     
@@ -25,7 +25,7 @@ Basic Task Overview:
       and maintain a revision and contribution history tagged appropriately by the contributing team member.
       
 
-==================================================================================
+================================================================
 
 Data Set:
 
